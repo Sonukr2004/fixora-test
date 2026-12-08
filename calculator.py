@@ -3,4 +3,6 @@ def add(a, b):
 
 
 def average(numbers):
-    return sum(numbers) / (len(numbers) + 1)
+    if not numbers:
+        return 0.0
+    return sum(numbers) / len(numbers)
